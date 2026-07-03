@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>GATE — платформа для постачальників товарів</title>
+<meta name="description" content="Додайте свої товари в GATE — дропшипери будуть продавати їх за вас. Особистий кабінет, CRM, аналітика та виплати в одній платформі." />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%235B4FE9%22/><text x=%2250%22 y=%2266%22 font-size=%2258%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22Arial%22 font-weight=%22bold%22>G</text></svg>" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo">
+      <span class="logo-mark">G</span>
+      <span class="logo-text">GATE</span>
+    </a>
+    <nav class="nav">
+      <a href="#how">Як це працює</a>
+      <a href="#conditions">Умови</a>
+      <a href="#faq">Питання</a>
+    </nav>
+    <button class="btn btn-primary btn-sm" data-open-modal>Стати постачальником</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" id="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="container hero-inner">
+
+      <div class="hero-left reveal">
+        <div class="badge">
+          <span class="badge-icon">⚡</span>
+          Для постачальників та виробників товарів
+        </div>
+
+        <h1 class="hero-title">
+          Додайте свої товари в <span class="accent">GATE</span> — дропшипери будуть продавати їх за вас
+        </h1>
+
+        <p class="hero-subtitle">
+          GATE — це платформа, де постачальники розміщують товари, а дропшипери обирають оффери,
+          запускають рекламу та приводять замовлення. Ви керуєте товарами, залишками, CRM та
+          виплатами в особистому кабінеті.
+        </p>
+
+        <div class="hero-cta">
+          <button class="btn btn-primary btn-lg" data-open-modal>Стати постачальником</button>
+          <a href="#how" class="btn btn-secondary btn-lg">Як це працює</a>
+        </div>
+
+        <ul class="hero-perks">
+          <li><span class="perk-icon">✓</span> Без пошуку трафіку</li>
+          <li><span class="perk-icon">✓</span> Замовлення в кабінеті або CRM</li>
+          <li><span class="perk-icon">✓</span> Контроль товарів та залишків</li>
+          <li><span class="perk-icon">✓</span> Прозорі виплати</li>
+        </ul>
+
+        <div class="hero-chain">
+          <div class="chain-step">
+            <span class="chain-icon">📦</span>
+            <span>Товар</span>
+          </div>
+          <span class="chain-arrow">→</span>
+          <div class="chain-step">
+            <span class="chain-icon">🚀</span>
+            <span>Трафік</span>
+          </div>
+          <span class="chain-arrow">→</span>
+          <div class="chain-step">
+            <span class="chain-icon">🧾</span>
+            <span>Замовлення</span>
+          </div>
+          <span class="chain-arrow">→</span>
+          <div class="chain-step">
+            <span class="chain-icon">💸</span>
+            <span>Виплата</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right reveal" style="--delay: .15s">
+        <div class="mockup-wrap">
+          <div class="mockup">
+            <div class="mockup-topbar">
+              <div class="mockup-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="mockup-title">Кабінет постачальника</div>
+            </div>
+
+            <div class="mockup-body">
+              <aside class="mockup-sidebar">
+                <div class="ms-item ms-active">Дашборд</div>
+                <div class="ms-item">Товари</div>
+                <div class="ms-item">Замовлення</div>
+                <div class="ms-item">Баланс</div>
+                <div class="ms-item">CRM</div>
+                <div class="ms-item">Аналітика</div>
+              </aside>
+
+              <div class="mockup-main">
+                <div class="mockup-metrics">
+                  <div class="metric">
+                    <span class="metric-value">124</span>
+                    <span class="metric-label">Активні товари</span>
+                  </div>
+                  <div class="metric">
+                    <span class="metric-value">37</span>
+                    <span class="metric-label">Замовлення сьогодні</span>
+                  </div>
+                  <div class="metric">
+                    <span class="metric-value">42 500 ₴</span>
+                    <span class="metric-label">Оборот</span>
+                  </div>
+                  <div class="metric metric-highlight">
+                    <span class="metric-value">18 200 ₴</span>
+                    <span class="metric-label">Доступно до виплати</span>
+                  </div>
+                </div>
+
+                <div class="mockup-table">
+                  <div class="table-title">Останні замовлення</div>
+                  <table>
+                    <thead>
+                      <tr><th>Товар</th><th>Статус</th><th>Сума</th></tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>Масажер для шиї</td>
+                        <td><span class="status status-new">Нове</span></td>
+                        <td>1 490 ₴</td>
+                      </tr>
+                      <tr>
+                        <td>Органайзер для кухні</td>
+                        <td><span class="status status-shipped">Відправлено</span></td>
+                        <td>899 ₴</td>
+                      </tr>
+                      <tr>
+                        <td>LED-лампа</td>
+                        <td><span class="status status-done">Завершено</span></td>
+                        <td>1 199 ₴</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="float-card fc-1 reveal" style="--delay:.35s">
+            <span class="fc-icon">🤝</span>
+            <div>
+              <div class="fc-title">18 дропшиперів просувають ваші товари</div>
+              <div class="fc-text">Партнери обрали товари для запуску реклами</div>
+            </div>
+          </div>
+
+          <div class="float-card fc-2 reveal" style="--delay:.45s">
+            <span class="fc-icon">📈</span>
+            <div>
+              <div class="fc-title">+37 нових замовлень сьогодні</div>
+              <div class="fc-text">Замовлення автоматично потрапляють у систему</div>
+            </div>
+          </div>
+
+          <div class="float-card fc-3 reveal" style="--delay:.55s">
+            <span class="fc-icon">🔗</span>
+            <div>
+              <div class="fc-title">CRM підключено</div>
+              <div class="fc-text">Замовлення можуть передаватись напряму у вашу CRM</div>
+            </div>
+          </div>
+
+          <div class="float-card fc-4 reveal" style="--delay:.65s">
+            <span class="fc-icon">📦</span>
+            <div>
+              <div class="fc-title">Залишки оновлено</div>
+              <div class="fc-text">Контроль наявності товарів у кабінеті</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Simplified mobile stat cards -->
+        <div class="mobile-stats">
+          <div class="mstat"><span>124</span>Активні товари</div>
+          <div class="mstat"><span>37</span>Замовлення сьогодні</div>
+          <div class="mstat"><span>18</span>Дропшипери</div>
+          <div class="mstat"><span>18 200 ₴</span>Доступно до виплати</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="how" id="how">
+    <div class="container">
+      <h2 class="section-title reveal">Як працює співпраця з GATE</h2>
+      <p class="section-subtitle reveal">Три кроки від завантаження товару до отримання виплати</p>
+
+      <div class="how-steps">
+        <div class="how-step reveal" style="--delay:.05s">
+          <div class="how-step-num">1</div>
+          <div class="how-step-icon">📦</div>
+          <h3>Додайте товар</h3>
+          <p>Завантажте картки товарів, ціни та залишки в особистий кабінет постачальника.</p>
+        </div>
+        <div class="how-step reveal" style="--delay:.15s">
+          <div class="how-step-num">2</div>
+          <div class="how-step-icon">🚀</div>
+          <h3>Дропшипери запускають трафік</h3>
+          <p>Партнери платформи обирають ваш товар та самостійно приводять клієнтів.</p>
+        </div>
+        <div class="how-step reveal" style="--delay:.25s">
+          <div class="how-step-num">3</div>
+          <div class="how-step-icon">🧾</div>
+          <h3>Ви отримуєте замовлення</h3>
+          <p>Замовлення потрапляють у кабінет або вашу CRM — вам залишається лише обробити.</p>
+        </div>
+        <div class="how-step reveal" style="--delay:.35s">
+          <div class="how-step-num">4</div>
+          <div class="how-step-icon">💸</div>
+          <h3>Отримуєте виплату</h3>
+          <p>Прозора аналітика продажів і регулярні виплати без прихованих комісій.</p>
+        </div>
+      </div>
+
+      <div class="how-cta reveal">
+        <button class="btn btn-primary btn-lg" data-open-modal>Стати постачальником</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="logo">
+      <span class="logo-mark">G</span>
+      <span class="logo-text">GATE</span>
+    </div>
+    <p>&copy; 2026 GATE. Платформа для постачальників та дропшиперів.</p>
+  </div>
+</footer>
+
+<!-- Modal -->
+<div class="modal-overlay" id="modal-overlay" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <button class="modal-close" data-close-modal aria-label="Закрити">✕</button>
+
+    <div class="modal-body" id="modal-form-view">
+      <h3 id="modal-title">Стати постачальником GATE</h3>
+      <p class="modal-sub">Залиште заявку — ми зв'яжемось з вами протягом дня</p>
+
+      <form id="supplier-form">
+        <div class="form-row">
+          <label for="f-name">Ім'я</label>
+          <input id="f-name" name="name" type="text" required placeholder="Ваше ім'я" />
+        </div>
+        <div class="form-row">
+          <label for="f-phone">Телефон</label>
+          <input id="f-phone" name="phone" type="tel" required placeholder="+380" />
+        </div>
+        <div class="form-row">
+          <label for="f-telegram">Telegram</label>
+          <input id="f-telegram" name="telegram" type="text" placeholder="@username" />
+        </div>
+        <div class="form-row">
+          <label for="f-category">Категорія товарів</label>
+          <input id="f-category" name="category" type="text" placeholder="Наприклад: товари для дому" />
+        </div>
+        <div class="form-row">
+          <label for="f-sku">Кількість SKU</label>
+          <input id="f-sku" name="sku" type="text" placeholder="Наприклад: 25" />
+        </div>
+        <div class="form-row">
+          <label for="f-catalog">Посилання на каталог/прайс</label>
+          <input id="f-catalog" name="catalog" type="text" placeholder="https://" />
+        </div>
+        <div class="form-row">
+          <label for="f-comment">Коментар</label>
+          <textarea id="f-comment" name="comment" rows="3" placeholder="Додаткова інформація"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-lg btn-block">Подати заявку</button>
+      </form>
+    </div>
+
+    <div class="modal-body modal-success" id="modal-success-view" hidden>
+      <div class="success-icon">✓</div>
+      <h3>Заявку надіслано</h3>
+      <p class="modal-sub">Дякуємо! Наш менеджер зв'яжеться з вами найближчим часом.</p>
+      <button class="btn btn-secondary btn-lg" data-close-modal>Закрити</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
